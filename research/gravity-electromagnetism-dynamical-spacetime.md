@@ -280,6 +280,6 @@ A null result is a useful outcome: it would show that the observed gravity–ele
 4. A. Subramanian, “The origin, evolution and signatures of primordial magnetic fields,” review entry point and cited literature on cosmological magnetic-field evolution: https://arxiv.org/abs/1504.02311
 5. A. Palessandro and T. Rothman, “A simple derivation of the Gertsenshtein effect,” *Physics of the Dark Universe* 40 (2023), 101187. https://doi.org/10.1016/j.dark.2023.101187
 6. J. Hwang and H. Noh, “On graviton–photon conversions in magnetic environments,” *Physics of the Dark Universe* 43 (2024), 101426. https://doi.org/10.1016/j.dark.2024.101426
-7. P. Anninos, T. Rothman, and A. Palessandro, “Graviton-Photon Oscillations in an Expanding Universe” (2024 preprint): https://arxiv.org/abs/2408.09331
+7. P. Anninos, T. Rothman, and A. Palessandro, “Graviton-Photon Oscillations in an Expanding Universe” (2024 preprint): https://arxiv.org/abs/2401.08346
 8. V. Domcke, C. Garcia-Cely, and S. M. Lee, “Gravitational wave scattering on magnetic fields,” *JCAP* 11 (2025) 016. https://doi.org/10.1088/1475-7516/2025/11/016
 9. A. Addazi, S. Capozziello, and Q. Gan, “Resonant graviton–photon conversion with stochastic magnetic field in the expanding universe,” *Physics of the Dark Universe* 48 (2025), 101844.
