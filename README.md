@@ -1,5 +1,8 @@
 # Universal Model of Persistent Spacetime
 
+![Research visual identity](./assets/research-header.svg)
+
+
 **Research program:** Theory of Persistent Spacetime (TPS)  
 **Method:** Observer's Method  
 **Status:** Foundational hypothesis / exploratory research  
