@@ -3,7 +3,7 @@
 **Research program:** Theory of Persistent Spacetime (TPS)  
 **Method:** Observer's Method  
 **Status:** Foundational hypothesis / exploratory research  
-**Version:** 0.5.0 · 2 December 2026
+**Version:** 0.6.0 · 2 December 2026
 
 > Investigating whether persistent physical structures can be described as dynamically stable configurations of interacting fields, events, and spacetime geometry.
 
@@ -94,7 +94,7 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [research/thermodynamic-arrow-and-vacuum.md](research/thermodynamic-arrow-and-vacuum.md) — temperature, vacuum, fluctuations, and irreversibility.
 - [research/dark-sector-cosmology-and-universal-model.md](research/dark-sector-cosmology-and-universal-model.md) — cosmological baseline, dark sector, constants, and geometry.
 - [research/relativistic-hydrodynamics-bridge.md](research/relativistic-hydrodynamics-bridge.md) — transport, relativistic fluids, and the limits of the Navier–Stokes analogy.
-- [research/gravity-electromagnetism-dynamical-spacetime.md](research/gravity-electromagnetism-dynamical-spacetime.md) — Einstein–Maxwell coupling, cosmological expansion, gravitational waves, and electromagnetic back-reaction.
+- [research/gravity-electromagnetism-dynamical-spacetime.md](research/gravity-electromagnetism-dynamical-spacetime.md) — Einstein–Maxwell coupling, cosmological expansion, gravitational waves, and electromagnetic back-reaction.\n- [research/spacetime-time-events-origins.md](research/spacetime-time-events-origins.md) — vacuum versus nothing, proper time, causal order, event definitions, and the limits of origin explanations.
 - [research/physical-constants-and-scale-bridges.md](research/physical-constants-and-scale-bridges.md) — dimensionless constants, running couplings, and scale matching.
 - [research/origins-of-matter-time-and-life.md](research/origins-of-matter-time-and-life.md) — early universe, matter asymmetry, time's arrow, and origin-of-life research.
 - [papers/TPS-001-persistence-fluctuation-events.md](papers/TPS-001-persistence-fluctuation-events.md) — integrated foundational manuscript, draft 0.1.
