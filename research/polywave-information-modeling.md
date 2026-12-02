@@ -42,7 +42,7 @@ For an orthogonal matrix (R), vectors transform as (v'=Rv), and rank-2 tensors a
 T'=RTR^{\mathsf T}.
 ]
 
-The implementation tests Euclidean norm preservation and symmetry preservation for symmetric tensors. These tests do not establish Lorentz covariance, general-coordinate covariance, gauge invariance, or correct transformation behavior for every physical tensor type. Those require explicit index conventions, metrics, basis transformations, and domain-specific validation.
+The implementation encodes named component channels on a shared support with `encode_component_fields` / `decode_component_fields`, and tests Euclidean norm preservation and symmetry preservation for symmetric tensors. Component-wise encoding is not by itself a tensor transformation law; the caller must preserve the declared index semantics. These tests do not establish Lorentz covariance, general-coordinate covariance, gauge invariance, or correct transformation behavior for every physical tensor type. Those require explicit index conventions, metrics, basis transformations, and domain-specific validation.
 
 ## 4. Graph and relational representation
 
