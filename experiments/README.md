@@ -97,6 +97,15 @@ This validates numerical bookkeeping for a scalar signal. It does **not** valida
 
 ## Polywave Information Modeling reference core
 
+Run the deterministic end-to-end demonstration from the repository root:
+
+```bash
+python3 experiments/polywave_demo.py --output /tmp/polywave-demo.json
+```
+
+It exercises scalar encoding/decoding, graph diffusion reconstruction, temporal state reconstruction, and Polywave Record JSON serialization.
+
+
 File: `polywave_core.py`
 
 This dependency-free module implements a JSON-serializable `PolywaveRecord`, normalized segmental Fourier encoding/decoding, Euclidean vector and rank-2 tensor rotations, a graph diffusion pyramid, and temporal state-transition reconstruction.
