@@ -254,4 +254,4 @@ For TPS, the defensible next step is not to declare that events emerge from noth
 8. H. D. Zeh, *The Physical Basis of the Direction of Time*, 5th ed., Springer (2007).
 9. R. M. Wald, *General Relativity*, University of Chicago Press (1984).
 10. J.-C. Hwang and H. Noh, “Maxwell equations in curved spacetime,” *European Physical Journal C* 83, 969 (2023). https://doi.org/10.1140/epjc/s10052-023-12135-0
-11. Planck Collaboration, “Planck 2018 results. VI. Cosmological parameters,” *Astronomy & Astrophysics* 641, A6 (2020). https://doi.org/10.1051/0004-6361/201833910
+11. Planck Collaboration, “Planck 2018 results. VI. Cosmological parameters,” *Astronomy & Astrophysics* 641, A6 (2020). https://doi.org/10.1051/0004-6361/201833910\n12. E. Anderson, “The Problem of Time in Quantum Gravity,” arXiv:1206.2403 (2012). https://arxiv.org/abs/1206.2403\n13. Stanford Encyclopedia of Philosophy, “Quantum Gravity,” section on the problem of time. https://plato.stanford.edu/entries/quantum-gravity/
