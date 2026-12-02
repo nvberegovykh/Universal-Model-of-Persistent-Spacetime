@@ -13,3 +13,12 @@
 - Added research backlog and independent manuscript review issue.
 
 All scientific claims remain subject to the status and limitations stated in the relevant documents.
+
+
+## 0.4.0 — 2026-12-02
+
+- Added an integrated TPS-001 manuscript draft.
+- Added a classical 1+1D Klein–Gordon field simulation with a spatially smeared persistence observable and energy monitoring.
+- Added unit tests for the scalar-field simulation and stability bound.
+- Added relativistic hydrodynamics, physical constants, scale-bridging, and origins research modules.
+- Added automated validation workflow; hosted Actions runs are being investigated because GitHub reports jobs failing before runner assignment.
