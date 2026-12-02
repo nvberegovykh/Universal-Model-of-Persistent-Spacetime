@@ -99,6 +99,7 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [research/gravity-electromagnetism-dynamical-spacetime.md](research/gravity-electromagnetism-dynamical-spacetime.md) — Einstein–Maxwell coupling, cosmological expansion, gravitational waves, and electromagnetic back-reaction.
 - [research/spacetime-time-events-origins.md](research/spacetime-time-events-origins.md) — vacuum versus nothing, proper time, causal order, event definitions, and the limits of origin explanations.
 - [research/polywave-information-modeling.md](research/polywave-information-modeling.md) — TPS-PIM-001 reference specification, record schema, reconstruction, tensor transformations, graph diffusion, and temporal encoding.
+- [experiments/polywave_demo.py](experiments/polywave_demo.py) — deterministic end-to-end field, graph, temporal and record serialization demonstration.
 - [experiments/polywave_core.py](experiments/polywave_core.py) — dependency-free Polywave Record, segmental Fourier, tensor, graph, and temporal reference methods.
 - [experiments/tests/test_polywave_core.py](experiments/tests/test_polywave_core.py) — automated PIM core tests.
 - [research/segmental-tensoric-polywave-hypothesis.md](research/segmental-tensoric-polywave-hypothesis.md) — STPH representation hypothesis, mathematical architecture, benchmark systems, and falsifiers.
