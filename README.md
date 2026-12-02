@@ -93,6 +93,7 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [research/seed-equation-reconstruction.md](research/seed-equation-reconstruction.md) — dimensional reconstruction of the original B/C proposal.
 - [research/thermodynamic-arrow-and-vacuum.md](research/thermodynamic-arrow-and-vacuum.md) — temperature, vacuum, fluctuations, and irreversibility.
 - [research/dark-sector-cosmology-and-universal-model.md](research/dark-sector-cosmology-and-universal-model.md) — cosmological baseline, dark sector, constants, and geometry.
+- [research/relativistic-hydrodynamics-bridge.md](research/relativistic-hydrodynamics-bridge.md) — transport, relativistic fluids, and the limits of the Navier–Stokes analogy.
 - [papers/TPS-001-persistence-fluctuation-events.md](papers/TPS-001-persistence-fluctuation-events.md) — integrated foundational manuscript, draft 0.1.
 - [research/research-agenda.md](research/research-agenda.md) — work packages and acceptance criteria.
 - [research/gr-qft-string-theory-bridge.md](research/gr-qft-string-theory-bridge.md) — orientation across GR, QFT, and string-theory approaches.
