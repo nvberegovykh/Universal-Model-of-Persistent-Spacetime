@@ -3,7 +3,7 @@
 **Research program:** Theory of Persistent Spacetime (TPS)  
 **Method:** Observer's Method  
 **Status:** Foundational hypothesis / exploratory research  
-**Version:** 0.7.0 · 2 December 2026
+**Version:** 0.8.0 · 2 December 2026
 
 > Investigating whether persistent physical structures can be described as dynamically stable configurations of interacting fields, events, and spacetime geometry.
 
@@ -94,7 +94,10 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [research/thermodynamic-arrow-and-vacuum.md](research/thermodynamic-arrow-and-vacuum.md) — temperature, vacuum, fluctuations, and irreversibility.
 - [research/dark-sector-cosmology-and-universal-model.md](research/dark-sector-cosmology-and-universal-model.md) — cosmological baseline, dark sector, constants, and geometry.
 - [research/relativistic-hydrodynamics-bridge.md](research/relativistic-hydrodynamics-bridge.md) — transport, relativistic fluids, and the limits of the Navier–Stokes analogy.
-- [research/gravity-electromagnetism-dynamical-spacetime.md](research/gravity-electromagnetism-dynamical-spacetime.md) — Einstein–Maxwell coupling, cosmological expansion, gravitational waves, and electromagnetic back-reaction.\n- [research/spacetime-time-events-origins.md](research/spacetime-time-events-origins.md) — vacuum versus nothing, proper time, causal order, event definitions, and the limits of origin explanations.\n- [research/segmental-tensoric-polywave-hypothesis.md](research/segmental-tensoric-polywave-hypothesis.md) — STPH representation hypothesis, mathematical architecture, benchmark systems, and falsifiers.
+- [research/gravity-electromagnetism-dynamical-spacetime.md](research/gravity-electromagnetism-dynamical-spacetime.md) — Einstein–Maxwell coupling, cosmological expansion, gravitational waves, and electromagnetic back-reaction.\n- [research/spacetime-time-events-origins.md](research/spacetime-time-events-origins.md) — vacuum versus nothing, proper time, causal order, event definitions, and the limits of origin explanations.\n- [research/polywave-information-modeling.md](research/polywave-information-modeling.md) — TPS-PIM-001 reference specification, record schema, reconstruction, tensor transformations, graph diffusion, and temporal encoding.
+- [experiments/polywave_core.py](experiments/polywave_core.py) — dependency-free Polywave Record, segmental Fourier, tensor, graph, and temporal reference methods.
+- [experiments/tests/test_polywave_core.py](experiments/tests/test_polywave_core.py) — automated PIM core tests.
+- [research/segmental-tensoric-polywave-hypothesis.md](research/segmental-tensoric-polywave-hypothesis.md) — STPH representation hypothesis, mathematical architecture, benchmark systems, and falsifiers.
 - [research/physical-constants-and-scale-bridges.md](research/physical-constants-and-scale-bridges.md) — dimensionless constants, running couplings, and scale matching.
 - [research/origins-of-matter-time-and-life.md](research/origins-of-matter-time-and-life.md) — early universe, matter asymmetry, time's arrow, and origin-of-life research.
 - [papers/TPS-001-persistence-fluctuation-events.md](papers/TPS-001-persistence-fluctuation-events.md) — integrated foundational manuscript, draft 0.1.
@@ -110,6 +113,10 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [experiments/ou_persistence.py](experiments/ou_persistence.py) — standard-library Ornstein–Uhlenbeck persistence benchmark.
 - [experiments/klein_gordon_1d.py](experiments/klein_gordon_1d.py) — classical scalar-field evolution with energy monitoring and field persistence correlation.
 - [experiments/maxwell_flrw_1d.py](experiments/maxwell_flrw_1d.py) — electromagnetic wave propagation on an expanding/contracting FLRW background.\n- [experiments/stph_reconstruction.py](experiments/stph_reconstruction.py) — segmented Fourier reconstruction and Parseval benchmark (representation test, not new physics).
+
+## Polywave Information Modeling
+
+The new [TPS-PIM-001 specification](research/polywave-information-modeling.md) defines a portable Polywave Record and reference methods for scalar signal decomposition, Euclidean vector/tensor transformations, graph diffusion pyramids, and temporal state reconstruction. These are informational modeling methods; they do not establish the universal physical STPH conjecture. Run the PIM tests with `python3 -m unittest discover -s experiments/tests -v`.
 
 ## Current research manuscript
 
