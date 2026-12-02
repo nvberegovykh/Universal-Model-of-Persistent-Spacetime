@@ -592,6 +592,12 @@ The module defines a segmental mode reconstruction, a reconstruction residual, o
 
 STPH can become a physical extension only if it recovers established equations and observables, matches consistently across scales, and yields a reproducible predictive or computational advantage over the relevant baseline.
 
+## Polywave information modeling
+
+The repository now distinguishes the physical Segmental Tensoric Polywave Hypothesis (STPH) from the engineering-oriented Polywave Information Modeling framework (TPS-PIM-001). PIM treats polywaves as a composable representation of sampled fields, tensor-valued attributes, graph relationships, and temporal state histories. Its canonical record stores identity, domain, support, decomposition metadata, coefficients, relationships, temporal information, quality metrics, and provenance.
+
+The reference implementation provides segmental Fourier encoding with a normalized partition of unity, Euclidean vector and rank-2 tensor transformations, a graph diffusion pyramid with telescoping reconstruction, and temporal state-transition encoding. These methods are intended as reproducible informational modeling primitives. They do not establish that physical objects are fundamentally waves, do not supply new physical dynamics, and do not demonstrate Lorentz covariance or a universal physical ontology. The implementation and its limitations are documented in [TPS-PIM-001](../research/polywave-information-modeling.md).
+
 ## References
 
 1. J. F. Donoghue, “General relativity as an effective field theory: The leading quantum corrections,” *Physical Review D* 50, 3874–3888 (1994). https://doi.org/10.1103/PhysRevD.50.3874
