@@ -61,3 +61,19 @@ python3 experiments/klein_gordon_1d.py --nx 256 --dx 0.1 --dt 0.05 --steps 4000 
 ```
 
 See [klein-gordon-benchmark.md](klein-gordon-benchmark.md) for equations, interpretation, and convergence requirements.
+
+
+## Maxwell field on an expanding/contracting FLRW background
+
+File: `maxwell_flrw_1d.py`
+
+Evolves a source-free transverse Maxwell wave in conformal coordinates on a prescribed spatially flat FLRW background. It tracks comoving energy and the corresponding physical field and energy-density scalings. The optional oscillating scale factor is an artificial toy history, not a realistic cosmological solution.
+
+Run:
+
+```bash
+python3 experiments/maxwell_flrw_1d.py --mode expanding --amplitude 0.01 --steps 1000
+python3 experiments/maxwell_flrw_1d.py --mode oscillating --amplitude 0.2 --frequency 0.1 --steps 1000
+```
+
+See [maxwell-flrw-benchmark.md](maxwell-flrw-benchmark.md) for assumptions and limitations.
