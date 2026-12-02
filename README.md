@@ -3,7 +3,7 @@
 **Research program:** Theory of Persistent Spacetime (TPS)  
 **Method:** Observer's Method  
 **Status:** Foundational hypothesis / exploratory research  
-**Version:** 0.3.0 · 2 December 2026
+**Version:** 0.4.0 · 2 December 2026
 
 > Investigating whether persistent physical structures can be described as dynamically stable configurations of interacting fields, events, and spacetime geometry.
 
@@ -94,6 +94,8 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [research/thermodynamic-arrow-and-vacuum.md](research/thermodynamic-arrow-and-vacuum.md) — temperature, vacuum, fluctuations, and irreversibility.
 - [research/dark-sector-cosmology-and-universal-model.md](research/dark-sector-cosmology-and-universal-model.md) — cosmological baseline, dark sector, constants, and geometry.
 - [research/relativistic-hydrodynamics-bridge.md](research/relativistic-hydrodynamics-bridge.md) — transport, relativistic fluids, and the limits of the Navier–Stokes analogy.
+- [research/physical-constants-and-scale-bridges.md](research/physical-constants-and-scale-bridges.md) — dimensionless constants, running couplings, and scale matching.
+- [research/origins-of-matter-time-and-life.md](research/origins-of-matter-time-and-life.md) — early universe, matter asymmetry, time's arrow, and origin-of-life research.
 - [papers/TPS-001-persistence-fluctuation-events.md](papers/TPS-001-persistence-fluctuation-events.md) — integrated foundational manuscript, draft 0.1.
 - [research/research-agenda.md](research/research-agenda.md) — work packages and acceptance criteria.
 - [research/gr-qft-string-theory-bridge.md](research/gr-qft-string-theory-bridge.md) — orientation across GR, QFT, and string-theory approaches.
