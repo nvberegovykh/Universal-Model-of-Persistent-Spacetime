@@ -26,6 +26,26 @@ class PolywaveCoreTests(unittest.TestCase):
         for i in range(101):
             self.assertAlmostEqual(sum(w[i] for w in windows), 1.0, places=12)
 
+    def test_vector_and_tensor_component_field_round_trip(self):
+        vector = {
+            "x": [math.sin(i / 7) for i in range(48)],
+            "y": [math.cos(i / 9) for i in range(48)],
+            "z": [0.01 * i for i in range(48)],
+        }
+        vector_encoded = pw.encode_component_fields(vector, segments=4, overlap=8)
+        vector_decoded = pw.decode_component_fields(vector_encoded)
+        for name in vector:
+            self.assertLess(pw.relative_error(vector[name], vector_decoded[name]), 1e-12)
+
+        tensor = {
+            "xx": vector["x"], "xy": vector["y"], "xz": vector["z"],
+            "yy": vector["z"], "yz": vector["x"], "zz": vector["y"],
+        }
+        tensor_encoded = pw.encode_component_fields(tensor, segments=4, overlap=8)
+        tensor_decoded = pw.decode_component_fields(tensor_encoded)
+        for name in tensor:
+            self.assertLess(pw.relative_error(tensor[name], tensor_decoded[name]), 1e-12)
+
     def test_vector_rotation_preserves_norm(self):
         c, s = math.cos(0.73), math.sin(0.73)
         r = [[c, -s, 0], [s, c, 0], [0, 0, 1]]
