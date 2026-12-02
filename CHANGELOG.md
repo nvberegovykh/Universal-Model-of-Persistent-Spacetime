@@ -22,3 +22,14 @@ All scientific claims remain subject to the status and limitations stated in the
 - Added unit tests for the scalar-field simulation and stability bound.
 - Added relativistic hydrodynamics, physical constants, scale-bridging, and origins research modules.
 - Added automated validation workflow; hosted Actions runs are being investigated because GitHub reports jobs failing before runner assignment.
+
+
+## 0.5.0 — 2026-12-02
+
+- Added a dedicated gravity–electromagnetism research module.
+- Clarified the distinction between classical vacuum, quantum vacuum, and dynamical spacetime geometry.
+- Added the Einstein–Maxwell baseline and the Gertsenshtein graviton–photon conversion literature.
+- Distinguished cosmological expansion from local expansion, shear, vorticity, and gravitational-wave tidal distortions.
+- Added a 1D conformal-coordinate Maxwell wave benchmark on prescribed FLRW scale-factor histories.
+- Added tests for comoving energy conservation and physical field/energy scaling.
+- Opened issue #10 for the coupled gravity–electromagnetism research programme.
