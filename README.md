@@ -46,17 +46,15 @@ See [docs/observer-method.md](docs/observer-method.md).
 
 The seed notes propose schematic relations such as
 
-\[
+$$
 B = \frac{\infty Q}{A}, \qquad C = \frac{B}{A},
-\]
+$$
 
-and refer to a corpuscular/tensoric representation, a time-dependent Euler-like function, \(\pi^3\), an interval \((-\Omega,\Omega)\), and an integral involving \(A\,dt/(\infty Q)\).
+and refer to a corpuscular/tensoric representation, a time-dependent Euler-like function, $\pi^3$, an interval $(-\Omega,\Omega)$, and an integral involving $A\,dt/(\infty Q)$.
 
 These are retained as **unvalidated seed notation**, not accepted physical equations. The variables, units, mathematical types, measure, limits, and operational meanings are not yet defined. Infinity cannot serve as an ordinary finite multiplier; any limiting or divergent expression needs a precise limiting procedure or regularization. See [docs/notation-and-dimensional-audit.md](docs/notation-and-dimensional-audit.md).
 
-A conservative formal starting point is a spacetime metric \(g_{\mu
-u}\), stress-energy tensor \(T_{\mu
-u}\), established matter fields, and covariant conservation laws. A proposed persistence degree of freedom must have a defined action, units, transformation properties, equations of motion, and measurement protocol.
+A conservative formal starting point is a spacetime metric $g_{\mu\nu}$, stress-energy tensor $T_{\mu\nu}$, established matter fields, and covariant conservation laws. A proposed persistence degree of freedom must have a defined action, units, transformation properties, equations of motion, and measurement protocol.
 
 ## Scientific guardrails
 
