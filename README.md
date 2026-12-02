@@ -54,7 +54,9 @@ and refer to a corpuscular/tensoric representation, a time-dependent Euler-like 
 
 These are retained as **unvalidated seed notation**, not accepted physical equations. The variables, units, mathematical types, measure, limits, and operational meanings are not yet defined. Infinity cannot serve as an ordinary finite multiplier; any limiting or divergent expression needs a precise limiting procedure or regularization. See [docs/notation-and-dimensional-audit.md](docs/notation-and-dimensional-audit.md).
 
-A conservative formal starting point is a spacetime metric \(g_{\mu\nu}\), stress-energy tensor \(T_{\mu\nu}\), established matter fields, and covariant conservation laws. A proposed persistence degree of freedom must have a defined action, units, transformation properties, equations of motion, and measurement protocol.
+A conservative formal starting point is a spacetime metric \(g_{\mu
+u}\), stress-energy tensor \(T_{\mu
+u}\), established matter fields, and covariant conservation laws. A proposed persistence degree of freedom must have a defined action, units, transformation properties, equations of motion, and measurement protocol.
 
 ## Scientific guardrails
 
@@ -94,7 +96,9 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [research/thermodynamic-arrow-and-vacuum.md](research/thermodynamic-arrow-and-vacuum.md) — temperature, vacuum, fluctuations, and irreversibility.
 - [research/dark-sector-cosmology-and-universal-model.md](research/dark-sector-cosmology-and-universal-model.md) — cosmological baseline, dark sector, constants, and geometry.
 - [research/relativistic-hydrodynamics-bridge.md](research/relativistic-hydrodynamics-bridge.md) — transport, relativistic fluids, and the limits of the Navier–Stokes analogy.
-- [research/gravity-electromagnetism-dynamical-spacetime.md](research/gravity-electromagnetism-dynamical-spacetime.md) — Einstein–Maxwell coupling, cosmological expansion, gravitational waves, and electromagnetic back-reaction.\n- [research/spacetime-time-events-origins.md](research/spacetime-time-events-origins.md) — vacuum versus nothing, proper time, causal order, event definitions, and the limits of origin explanations.\n- [research/polywave-information-modeling.md](research/polywave-information-modeling.md) — TPS-PIM-001 reference specification, record schema, reconstruction, tensor transformations, graph diffusion, and temporal encoding.
+- [research/gravity-electromagnetism-dynamical-spacetime.md](research/gravity-electromagnetism-dynamical-spacetime.md) — Einstein–Maxwell coupling, cosmological expansion, gravitational waves, and electromagnetic back-reaction.
+- [research/spacetime-time-events-origins.md](research/spacetime-time-events-origins.md) — vacuum versus nothing, proper time, causal order, event definitions, and the limits of origin explanations.
+- [research/polywave-information-modeling.md](research/polywave-information-modeling.md) — TPS-PIM-001 reference specification, record schema, reconstruction, tensor transformations, graph diffusion, and temporal encoding.
 - [experiments/polywave_core.py](experiments/polywave_core.py) — dependency-free Polywave Record, segmental Fourier, tensor, graph, and temporal reference methods.
 - [experiments/tests/test_polywave_core.py](experiments/tests/test_polywave_core.py) — automated PIM core tests.
 - [research/segmental-tensoric-polywave-hypothesis.md](research/segmental-tensoric-polywave-hypothesis.md) — STPH representation hypothesis, mathematical architecture, benchmark systems, and falsifiers.
@@ -112,7 +116,8 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [experiments/README.md](experiments/README.md) — reproducible benchmark guide.
 - [experiments/ou_persistence.py](experiments/ou_persistence.py) — standard-library Ornstein–Uhlenbeck persistence benchmark.
 - [experiments/klein_gordon_1d.py](experiments/klein_gordon_1d.py) — classical scalar-field evolution with energy monitoring and field persistence correlation.
-- [experiments/maxwell_flrw_1d.py](experiments/maxwell_flrw_1d.py) — electromagnetic wave propagation on an expanding/contracting FLRW background.\n- [experiments/stph_reconstruction.py](experiments/stph_reconstruction.py) — segmented Fourier reconstruction and Parseval benchmark (representation test, not new physics).
+- [experiments/maxwell_flrw_1d.py](experiments/maxwell_flrw_1d.py) — electromagnetic wave propagation on an expanding/contracting FLRW background.
+- [experiments/stph_reconstruction.py](experiments/stph_reconstruction.py) — segmented Fourier reconstruction and Parseval benchmark (representation test, not new physics).
 
 ## Polywave Information Modeling
 
