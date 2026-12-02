@@ -46,3 +46,18 @@ Run the unit tests:
 ```bash
 python3 -m unittest discover -s experiments/tests -v
 ```
+
+
+## Classical Klein–Gordon field benchmark
+
+File: `klein_gordon_1d.py`
+
+This evolves a classical real scalar field on a fixed flat periodic 1+1D background, measures a spatially smeared field observable, estimates its autocorrelation, and monitors numerical energy drift. It is a conventional free-field baseline, not a quantum-gravity model.
+
+Run:
+
+```bash
+python3 experiments/klein_gordon_1d.py --nx 256 --dx 0.1 --dt 0.05 --steps 4000 --mass 1.0 --width 0.5
+```
+
+See [klein-gordon-benchmark.md](klein-gordon-benchmark.md) for equations, interpretation, and convergence requirements.
