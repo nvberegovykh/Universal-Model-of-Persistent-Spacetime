@@ -582,6 +582,16 @@ An event's coordinate or clock label locates it; it does not explain its cause. 
 
 The companion module defines a proposed operational event record and separates established GR/QFT foundations from open hypotheses about emergent time and ultimate origins. It proposes no new law. Its acceptance criteria require exact baseline solutions, invariant observables, reproducible event protocols, and a model-specific relational-time construction before any new mechanism is claimed.
 
+## 17. Segmental Tensoric Polywave Hypothesis
+
+The companion module [TPS-STPH-001 — Segmental Tensoric Polywave Hypothesis](../research/segmental-tensoric-polywave-hypothesis.md) formalizes the proposal that physical systems may be represented, at a stated resolution and within a domain of validity, by localized interacting field modes with specified symmetry and tensor/spinor transformation properties.
+
+This is initially a representation hypothesis, not an assertion that all objects are literally classical waves. Fourier and wavelet methods, scalar–vector–tensor decompositions, quantum field excitations, solitons, and effective theories already provide parts of this architecture. A mode expansion alone is not new physics, and basis functions are not automatically independently existing constituents.
+
+The module defines a segmental mode reconstruction, a reconstruction residual, observer/gauge limitations, six benchmark systems (scalar packet, electromagnetic field, photon, electron, atom/solid, and gravitational wave), and falsifiers. Its first code benchmark validates only scalar periodic-signal reconstruction and Parseval bookkeeping. Tensor, quantum, covariance, and universal-representability claims remain untested.
+
+STPH can become a physical extension only if it recovers established equations and observables, matches consistently across scales, and yields a reproducible predictive or computational advantage over the relevant baseline.
+
 ## References
 
 1. J. F. Donoghue, “General relativity as an effective field theory: The leading quantum corrections,” *Physical Review D* 50, 3874–3888 (1994). https://doi.org/10.1103/PhysRevD.50.3874
