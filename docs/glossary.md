@@ -21,3 +21,10 @@ This glossary fixes working meanings. Where a term has multiple technical meanin
 - **Effective theory:** description valid over a specified range of scales, retaining relevant degrees of freedom and parameterizing unresolved short-distance physics.
 - **String theory:** family of theoretical frameworks in which fundamental excitations include one-dimensional strings; specific formulation and compactification assumptions must be named.
 - **Observer's Method:** the evidence-preserving, baseline-first, falsifiability-oriented research protocol documented in this repository.
+\n- **Coordinate time:** a chart-dependent parameter used to label spacetime points; not by itself a physical clock reading.
+- **Proper time:** invariant time interval along a timelike worldline, measured by an ideal clock following that path.
+- **Causal structure:** the relations of possible causal influence encoded by the metric's light cones and global spacetime structure.
+- **Classical vacuum solution:** a solution of the gravitational field equations with the specified non-gravitational stress-energy set to zero; it need not be flat.
+- **Absolute nothing:** a philosophical term for the absence of spacetime, fields, laws, states, and structure; not a standard physical vacuum state.
+- **Physical event record:** a proposed operational record specifying region, time label, state change, causal context, and uncertainty; see TPS-TIME-001.
+- **Initial/boundary data:** data supplied to formulate a dynamical or constraint problem; their use does not explain their own ultimate existence.
