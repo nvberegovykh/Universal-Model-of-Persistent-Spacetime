@@ -115,3 +115,14 @@ The two items above document an announced result and CMI's stated evaluation pro
 51. “Testing general relativity in cosmology,” *Living Reviews in Relativity* (2019). https://pmc.ncbi.nlm.nih.gov/articles/PMC6299071/
 52. D. Baumann, *Cosmology*, lecture notes, cosmological perturbations and scalar–vector–tensor decomposition. https://arxiv.org/abs/1807.03098
 53. I. Daubechies, *Ten Lectures on Wavelets*, SIAM (1992).
+
+
+## Polywave information modeling and multiscale methods
+
+54. I. Daubechies, *Ten Lectures on Wavelets*, CBMS-NSF Regional Conference Series in Applied Mathematics 61, SIAM (1992).
+55. R. R. Coifman and M. Maggioni, “Diffusion Wavelets,” *Applied and Computational Harmonic Analysis* 21(1), 53–94 (2006). https://doi.org/10.1016/j.acha.2006.04.004
+56. D. I. Shuman, S. K. Narang, P. Frossard, A. Ortega, and P. Vandergheynst, “The Emerging Field of Signal Processing on Graphs: Extending High-Dimensional Data Analysis to Networks and Other Irregular Domains,” *IEEE Signal Processing Magazine* 30(3), 83–98 (2013). https://doi.org/10.1109/MSP.2012.2235192
+57. D. K. Hammond, P. Vandergheynst, and R. Gribonval, “Wavelets on Graphs via Spectral Graph Theory,” *Applied and Computational Harmonic Analysis* 30(2), 129–150 (2011). https://doi.org/10.1016/j.acha.2010.04.005
+58. T. G. Kolda and B. W. Bader, “Tensor Decompositions and Applications,” *SIAM Review* 51(3), 455–500 (2009). https://doi.org/10.1137/07070111X
+59. I. V. Oseledets, “Tensor-Train Decomposition,” *SIAM Journal on Scientific Computing* 33(5), 2295–2317 (2011). https://doi.org/10.1137/090752286
+60. S. Mallat, *A Wavelet Tour of Signal Processing*, 3rd ed., Academic Press (2008).
