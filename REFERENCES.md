@@ -107,3 +107,5 @@ The two items above document an announced result and CMI's stated evaluation pro
 45. K. V. Kuchař, “Time and Interpretations of Quantum Gravity,” in *Proceedings of the 4th Canadian Conference on General Relativity and Relativistic Astrophysics* (1992).
 46. H. D. Zeh, *The Physical Basis of the Direction of Time*, 5th ed., Springer (2007).
 47. J.-C. Hwang and H. Noh, “Maxwell equations in curved spacetime,” *European Physical Journal C* 83, 969 (2023). https://doi.org/10.1140/epjc/s10052-023-12135-0
+\n48. E. Anderson, “The Problem of Time in Quantum Gravity,” arXiv:1206.2403 (2012). https://arxiv.org/abs/1206.2403
+49. Stanford Encyclopedia of Philosophy, “Quantum Gravity,” section on the problem of time. https://plato.stanford.edu/entries/quantum-gravity/
