@@ -19,3 +19,6 @@ Before external submission:
 - invite subject-matter review;
 - record changes and responses to criticism;
 - do not describe the manuscript as peer reviewed or experimentally confirmed.
+\n\n## Companion foundational module
+
+- [TPS-TIME-001 — Spacetime, Temporal Order, Events, and the Origin Problem](../research/spacetime-time-events-origins.md): companion research note distinguishing spacetime geometry, proper time, causal structure, events, and ultimate origin questions.
