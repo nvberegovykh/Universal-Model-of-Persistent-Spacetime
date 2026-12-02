@@ -98,7 +98,9 @@ The two items above document an announced result and CMI's stated evaluation pro
 38. P. Anninos, T. Rothman, and A. Palessandro, “Graviton-photon oscillations in an expanding universe,” *Physics of the Dark Universe* 44 (2024), 101480. https://doi.org/10.1016/j.dark.2024.101480 ; https://arxiv.org/abs/2401.08346
 39. V. Domcke, C. Garcia-Cely, and S. M. Lee, “Gravitational wave scattering on magnetic fields,” *JCAP* 11 (2025) 016. https://doi.org/10.1088/1475-7516/2025/11/016
 40. A. Addazi, S. Capozziello, and Q. Gan, “Resonant graviton–photon conversion with stochastic magnetic field in the expanding universe,” *Physics of the Dark Universe* 48 (2025), 101844.
-\n\n## Spacetime, causal structure, and the problem of time
+
+
+## Spacetime, causal structure, and the problem of time
 
 41. A. Einstein, “The Foundation of the General Theory of Relativity,” *Annalen der Physik* 49 (1916). English translation: https://einsteinpapers.press.princeton.edu/vol6-trans/158
 42. A. Carlotto, “The general relativistic constraint equations,” *Living Reviews in Relativity* 24, 2 (2021). https://doi.org/10.1007/s41114-020-00030-z
@@ -107,9 +109,12 @@ The two items above document an announced result and CMI's stated evaluation pro
 45. K. V. Kuchař, “Time and Interpretations of Quantum Gravity,” in *Proceedings of the 4th Canadian Conference on General Relativity and Relativistic Astrophysics* (1992).
 46. H. D. Zeh, *The Physical Basis of the Direction of Time*, 5th ed., Springer (2007).
 47. J.-C. Hwang and H. Noh, “Maxwell equations in curved spacetime,” *European Physical Journal C* 83, 969 (2023). https://doi.org/10.1140/epjc/s10052-023-12135-0
-\n48. E. Anderson, “The Problem of Time in Quantum Gravity,” arXiv:1206.2403 (2012). https://arxiv.org/abs/1206.2403
+
+48. E. Anderson, “The Problem of Time in Quantum Gravity,” arXiv:1206.2403 (2012). https://arxiv.org/abs/1206.2403
 49. Stanford Encyclopedia of Philosophy, “Quantum Gravity,” section on the problem of time. https://plato.stanford.edu/entries/quantum-gravity/
-\n\n## Segmental modes and tensor decompositions
+
+
+## Segmental modes and tensor decompositions
 
 50. C. Clarkson and B. Osano, “Locally extracting scalar, vector and tensor modes in cosmological perturbation theory,” *Physical Review D* 85, 063518 (2012). https://arxiv.org/abs/1102.4265
 51. “Testing general relativity in cosmology,” *Living Reviews in Relativity* (2019). https://pmc.ncbi.nlm.nih.gov/articles/PMC6299071/
