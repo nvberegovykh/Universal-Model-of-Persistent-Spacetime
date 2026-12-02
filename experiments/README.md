@@ -91,3 +91,18 @@ python3 -m unittest discover -s experiments/tests -v
 ```
 
 This validates numerical bookkeeping for a scalar signal. It does **not** validate tensor modes, quantum particles, matter ontology, covariance, or the universal STPH conjecture. Those require separate physical models and benchmarks.
+
+
+## Polywave Information Modeling reference core
+
+File: `polywave_core.py`
+
+This dependency-free module implements a JSON-serializable `PolywaveRecord`, normalized segmental Fourier encoding/decoding, Euclidean vector and rank-2 tensor rotations, a graph diffusion pyramid, and temporal state-transition reconstruction.
+
+Run the tests:
+
+```bash
+python3 -m unittest discover -s experiments/tests -v
+```
+
+The graph pyramid uses row-normalized neighbor averaging and telescoping detail coefficients; it is not a spectral graph-wavelet implementation. Tensor tests cover orthogonal Euclidean transformations only, not Lorentz or general-coordinate covariance. The direct DFT is a correctness baseline with quadratic computational cost, not a production FFT implementation. See [../research/polywave-information-modeling.md](../research/polywave-information-modeling.md).
