@@ -1,1 +1,102 @@
-# Universal-Model-of-Persistent-Spacetime
+# Universal Model of Persistent Spacetime
+
+**Research program:** Theory of Persistent Spacetime (TPS)  
+**Method:** Observer's Method  
+**Status:** Foundational hypothesis / exploratory research  
+**Version:** 0.2.0 · 2 December 2026
+
+> Investigating whether persistent physical structures can be described as dynamically stable configurations of interacting fields, events, and spacetime geometry.
+
+## Abstract
+
+The Theory of Persistent Spacetime (TPS) is a proposed research framework for studying the emergence, persistence, interaction, transformation, and dissolution of physical structures across scales. It aims to build a disciplined bridge among general relativity (GR), quantum field theory (QFT), thermodynamics, statistical mechanics, fluid dynamics, particle physics, and cosmology.
+
+The motivating intuition is that the universe is not merely a collection of static objects: it is a system of evolving fields and events. Matter, radiation, compact objects, and cosmic structures may be investigated as persistent patterns whose stability depends on dynamics, conserved quantities, interactions, and boundary conditions.
+
+**TPS is not an established physical theory.** This repository does not claim a completed unification, a derivation of physical constants, proof of sub-Planckian structure, or a replacement for GR or QFT. Its first obligation is to turn intuitions into precise definitions, mathematically consistent models, and falsifiable predictions while recovering established theories in their tested limits.
+
+## Core question
+
+Can a minimal, covariant, mathematically well-posed model describe physical persistence and transformation across multiple scales while remaining compatible with the experimentally successful limits of GR and QFT?
+
+## The Observer's Method
+
+1. Preserve observations and source provenance.
+2. Separate observed facts, established theory, mathematical derivations, hypotheses, analogies, and unknowns.
+3. State the system, scale, frame, boundary conditions, assumptions, and validity domain.
+4. Build the minimum model needed to address the question.
+5. Check dimensions, symmetries, conservation laws, covariance, stability, causality, and limiting behavior.
+6. Derive predictions before fitting parameters.
+7. Compare with data and competing explanations; preserve null results and uncertainty.
+8. Expand only when evidence or a demonstrated model failure requires it.
+
+See [docs/observer-method.md](docs/observer-method.md).
+
+## Research pillars
+
+- **Spacetime and gravity:** metric geometry, curvature, geodesics, horizons, gravitational waves, strong-field regimes.
+- **Quantum foundations:** quantum fields, excitations, spin, entanglement, vacuum states, candidate quantum-gravity descriptions, and string theory.
+- **Thermodynamics and time:** entropy, equilibrium, fluctuations, coarse-graining, causal order, and the low-entropy past.
+- **Transport and emergence:** conservation laws, continuum limits, hydrodynamics, turbulence, and effective field descriptions.
+- **Matter and antimatter:** pair production, annihilation, CP violation, baryon-number violation, and baryogenesis.
+- **Cosmology:** dark matter, dark energy, expansion history, cosmic structure, topology, and observational limits on rotation or anisotropy.
+- **Origins and complexity:** stable chemistry, non-equilibrium organization, information processing, and life.
+
+## Initial mathematical discipline
+
+The seed notes propose schematic relations such as
+
+\[
+B = \frac{\infty Q}{A}, \qquad C = \frac{B}{A},
+\]
+
+and refer to a corpuscular/tensoric representation, a time-dependent Euler-like function, \(\pi^3\), an interval \((-\Omega,\Omega)\), and an integral involving \(A\,dt/(\infty Q)\).
+
+These are retained as **unvalidated seed notation**, not accepted physical equations. The variables, units, mathematical types, measure, limits, and operational meanings are not yet defined. Infinity cannot serve as an ordinary finite multiplier; any limiting or divergent expression needs a precise limiting procedure or regularization. See [docs/notation-and-dimensional-audit.md](docs/notation-and-dimensional-audit.md).
+
+A conservative formal starting point is a spacetime metric \(g_{\mu\nu}\), stress-energy tensor \(T_{\mu\nu}\), established matter fields, and covariant conservation laws. A proposed persistence degree of freedom must have a defined action, units, transformation properties, equations of motion, and measurement protocol.
+
+## Scientific guardrails
+
+- **Zero temperature is not zero existence.** Temperature is a thermodynamic property; a quantum ground state may have nontrivial correlations and fluctuations.
+- **The Planck scale is not a measured pixel size.** The Planck length is a dimensional scale formed from constants; experimentally validated sub-Planckian physics is unavailable.
+- **Irreversibility is not universal microscopic one-way motion.** Many microscopic laws have time-reversal symmetries; macroscopic arrows involve statistical mechanics, coarse-graining, and boundary conditions.
+- **A graviton is hypothetical.** In perturbative quantum gravity it is the spin-2 quantum associated with a weak gravitational-field perturbation, not an established photon-derived impulse.
+- **A black hole is not empty space.** The event horizon is a causal boundary; questions about singularities and quantum interiors remain open.
+- **A fluid analogy is not a derivation.** Navier–Stokes can inform transport modelling only when the effective degrees of freedom, conservation laws, and regime of validity are specified.
+- **Dark matter and dark energy are distinct inferred phenomena.** Their underlying physical nature remains unresolved.
+
+## Important 2026 literature note: Navier–Stokes
+
+On 8 September 2026, OpenAI publicly announced a proposed proof of finite-time breakdown scenarios for 3D Navier–Stokes and Euler equations, accompanied by a Lean formalization. On 11 September 2026, the Clay Mathematics Institute acknowledged the announcement and stated that the prize-evaluation process is deliberately unhurried. This repository therefore treats the result as a major announced mathematical development under community scrutiny, **not as a silently settled Millennium Prize problem**. TPS must cite the paper and formalization directly when using it and must not overstate its implications for physical spacetime.
+
+Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-solution/) · [Clay Mathematics Institute announcement](https://www.claymath.org/news/navier-stokes-announcement/) · [Lean formalization](https://github.com/openai/NavierStokesAndEuler).
+
+## First milestones
+
+1. Freeze a glossary and dimensional notation.
+2. Reproduce baseline results from GR, QFT, thermodynamics, and standard cosmology.
+3. Define an operational persistence observable.
+4. Construct a minimal covariant toy model and derive its field equations.
+5. Test well-posedness, stability, conservation, and known limiting cases.
+6. Derive at least one prediction that differs from the baseline.
+7. Compare against observations and publish null results and limitations.
+
+## Repository map
+
+- [docs/observer-method.md](docs/observer-method.md) — research protocol.
+- [docs/notation-and-dimensional-audit.md](docs/notation-and-dimensional-audit.md) — audit of the seed equations.
+- [docs/glossary.md](docs/glossary.md) — controlled terminology.
+- [research/foundations-and-open-problems.md](research/foundations-and-open-problems.md) — scientific map and open questions.
+- [research/first-model-roadmap.md](research/first-model-roadmap.md) — staged mathematical plan.
+- [research/research-agenda.md](research/research-agenda.md) — work packages and acceptance criteria.
+- [REFERENCES.md](REFERENCES.md) — cited baseline literature.
+- [CITATION.cff](CITATION.cff) — citation metadata.
+
+## Citation and contribution policy
+
+Credit original authors and primary sources. Cite exact papers, editions, DOIs, and versions. Clearly distinguish source-derived statements from original derivations and hypotheses. Contributions should include assumptions, units, derivations, reproducible code, uncertainty, competing explanations, and limitations.
+
+## License
+
+This repository contains an MIT license. See [LICENSE](LICENSE).
