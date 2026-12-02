@@ -82,3 +82,8 @@ This register documents the baseline literature and source material used to fram
 32. Clay Mathematics Institute, “Navier-Stokes Announcement” (11 September 2026): https://www.claymath.org/news/navier-stokes-announcement/
 
 The two items above document an announced result and CMI's stated evaluation process. They do not document a prize award or completed institutional recognition. Re-check status before each publication that discusses this development.
+
+
+## Current Particle Data Group review portal
+
+33. Particle Data Group, *Review of Particle Physics*, 2026 Astrophysics & Cosmology review index. This is the current entry point for the 2026 reviews on cosmological parameters, dark matter, dark energy, CMB, and related topics: https://pdg.lbl.gov/2026/reviews/astro-cosmo.html
