@@ -3,7 +3,7 @@
 **A foundational research manuscript for the Universal Model of Persistent Spacetime**  
 **Author:** Nikita Beregovykh  
 **Research protocol:** Observer's Method  
-**Version:** Draft 0.1 · 2 December 2026  
+**Version:** Draft 0.2 · 2 December 2026  
 **Status:** Exploratory theoretical framework; not peer reviewed; no new physical law claimed
 
 ---
