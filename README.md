@@ -3,7 +3,7 @@
 **Research program:** Theory of Persistent Spacetime (TPS)  
 **Method:** Observer's Method  
 **Status:** Foundational hypothesis / exploratory research  
-**Version:** 0.4.0 · 2 December 2026
+**Version:** 0.5.0 · 2 December 2026
 
 > Investigating whether persistent physical structures can be described as dynamically stable configurations of interacting fields, events, and spacetime geometry.
 
@@ -109,6 +109,7 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [experiments/README.md](experiments/README.md) — reproducible benchmark guide.
 - [experiments/ou_persistence.py](experiments/ou_persistence.py) — standard-library Ornstein–Uhlenbeck persistence benchmark.
 - [experiments/klein_gordon_1d.py](experiments/klein_gordon_1d.py) — classical scalar-field evolution with energy monitoring and field persistence correlation.
+- [experiments/maxwell_flrw_1d.py](experiments/maxwell_flrw_1d.py) — electromagnetic wave propagation on an expanding/contracting FLRW background.
 
 ## Current research manuscript
 
