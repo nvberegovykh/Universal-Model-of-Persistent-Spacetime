@@ -77,7 +77,9 @@ python3 experiments/maxwell_flrw_1d.py --mode oscillating --amplitude 0.2 --freq
 ```
 
 See [maxwell-flrw-benchmark.md](maxwell-flrw-benchmark.md) for assumptions and limitations.
-\n\n## STPH segmental Fourier reconstruction benchmark
+
+
+## STPH segmental Fourier reconstruction benchmark
 
 File: `stph_reconstruction.py`
 
