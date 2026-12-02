@@ -87,3 +87,14 @@ The two items above document an announced result and CMI's stated evaluation pro
 ## Current Particle Data Group review portal
 
 33. Particle Data Group, *Review of Particle Physics*, 2026 Astrophysics & Cosmology review index. This is the current entry point for the 2026 reviews on cosmological parameters, dark matter, dark energy, CMB, and related topics: https://pdg.lbl.gov/2026/reviews/astro-cosmo.html
+
+
+## Gravity–electromagnetism coupling and cosmological magnetic fields
+
+34. L. Combi and G. E. Romero, “Electromagnetic fields and charges in expanding universes,” *Physical Review D* 99, 064017 (2019). https://doi.org/10.1103/PhysRevD.99.064017 ; https://arxiv.org/abs/1903.01877
+35. K. Subramanian, “The origin, evolution and signatures of primordial magnetic fields,” *Reports on Progress in Physics* 79, 076901 (2016). https://doi.org/10.1088/0034-4885/79/7/076901 ; https://arxiv.org/abs/1504.02311
+36. A. Palessandro and T. Rothman, “A simple derivation of the Gertsenshtein effect,” *Physics of the Dark Universe* 40 (2023), 101187. https://doi.org/10.1016/j.dark.2023.101187
+37. J. Hwang and H. Noh, “On graviton–photon conversions in magnetic environments,” *Physics of the Dark Universe* 43 (2024), 101426. https://doi.org/10.1016/j.dark.2024.101426
+38. P. Anninos, T. Rothman, and A. Palessandro, “Graviton-photon oscillations in an expanding universe,” *Physics of the Dark Universe* 44 (2024), 101480. https://doi.org/10.1016/j.dark.2024.101480 ; https://arxiv.org/abs/2401.08346
+39. V. Domcke, C. Garcia-Cely, and S. M. Lee, “Gravitational wave scattering on magnetic fields,” *JCAP* 11 (2025) 016. https://doi.org/10.1088/1475-7516/2025/11/016
+40. A. Addazi, S. Capozziello, and Q. Gan, “Resonant graviton–photon conversion with stochastic magnetic field in the expanding universe,” *Physics of the Dark Universe* 48 (2025), 101844.
