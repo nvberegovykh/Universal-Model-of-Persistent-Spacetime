@@ -1,0 +1,48 @@
+# Reproducible Experiments
+
+All scripts in this directory are deliberately modest validation examples. They do not simulate spacetime or establish new physics.
+
+## Ornstein–Uhlenbeck persistence benchmark
+
+File: `ou_persistence.py`
+
+This generates an exactly discretized stationary Ornstein–Uhlenbeck process,
+
+\[
+X_{n+1}=aX_n+\sigma\sqrt{1-a^2}\,\eta_n,
+\qquad
+a=e^{-\gamma\Delta t},
+\qquad
+\eta_n\sim\mathcal N(0,1).
+\]
+
+For this process, the theoretical normalized autocorrelation is
+
+\[
+C(k\Delta t)=e^{-\gamma k\Delta t},
+\]
+
+and its theoretical e-folding time is \(\tau_p=1/\gamma\).
+
+Run:
+
+```bash
+python3 experiments/ou_persistence.py --gamma 0.8 --dt 0.01 --steps 200000 --seed 7
+```
+
+The script writes a CSV containing lag, time, sample correlation, and theoretical correlation. The sample estimate fluctuates around the theoretical value because of finite sample size; repeat with longer runs and multiple seeds to estimate uncertainty.
+
+## Interpretation limits
+
+- The Ornstein–Uhlenbeck process is a stochastic benchmark, not a model of the quantum vacuum.
+- The parameter \(\gamma\) is a relaxation rate, not a new physical constant.
+- The autocorrelation timescale is a property of the process and sampling protocol.
+- Do not infer spacetime microstructure, particle production, or energy creation from this toy process.
+
+## Validation
+
+Run the unit tests:
+
+```bash
+python3 -m unittest discover -s experiments/tests -v
+```
