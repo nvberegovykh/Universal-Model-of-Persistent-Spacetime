@@ -40,3 +40,11 @@ All scientific claims remain subject to the status and limitations stated in the
 - Added an operational event-record proposal and falsifiable research hypotheses.
 - Integrated the time/events/origins module into TPS-001 and the repository research map.
 - Advanced the manuscript to draft 0.2 and repository metadata to 0.6.0.
+\n\n## 0.7.0 — 2026-12-02
+
+- Added TPS-STPH-001, a formal representation hypothesis for segmental tensoric polywaves.
+- Distinguished a representation framework from an ontological claim that all objects are literally waves.
+- Defined segment, tensorial representation, polywave mode, reconstruction residual, and observer/gauge limitations.
+- Mapped STPH against Fourier, wavelet, SVT, QFT, soliton, effective-field, and numerical-relativity methods.
+- Added six benchmark systems and falsifiable hypotheses, including universal representability.
+- Added a standard-library segmented Fourier reconstruction and Parseval benchmark with unit tests.
