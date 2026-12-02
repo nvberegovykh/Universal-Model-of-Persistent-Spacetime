@@ -572,6 +572,16 @@ The proposed path is therefore conservative in method and ambitious in scope: re
 
 ---
 
+## 16. Spacetime, temporal order, events, and origins
+
+A companion module, [TPS-TIME-001 — Spacetime, Temporal Order, Events, and the Origin Problem](../research/spacetime-time-events-origins.md), formalizes a distinction foundational to TPS: matter, spacetime geometry, measured time, physical change, events, causes, and ultimate origins are not interchangeable concepts.
+
+In GR, a matter-free region can still possess a nontrivial metric and gravitational dynamics. Proper time is a geometric interval along a timelike worldline; a physical clock realizes a measurement but is not the definition of the metric. A quantum vacuum is a field state, not absolute nothing.
+
+An event's coordinate or clock label locates it; it does not explain its cause. A physical causal account requires a specified state, dynamical law, constraints, and initial or boundary data. The hot Big Bang framework describes the early hot, dense evolution of the observable universe, but classical extrapolation toward a singular boundary does not by itself explain why spacetime, laws, or those boundary conditions exist. In some candidate models, asking what happened "before" a temporal boundary may be undefined; this is model-dependent, not a universal conclusion.
+
+The companion module defines a proposed operational event record and separates established GR/QFT foundations from open hypotheses about emergent time and ultimate origins. It proposes no new law. Its acceptance criteria require exact baseline solutions, invariant observables, reproducible event protocols, and a model-specific relational-time construction before any new mechanism is claimed.
+
 ## References
 
 1. J. F. Donoghue, “General relativity as an effective field theory: The leading quantum corrections,” *Physical Review D* 50, 3874–3888 (1994). https://doi.org/10.1103/PhysRevD.50.3874
