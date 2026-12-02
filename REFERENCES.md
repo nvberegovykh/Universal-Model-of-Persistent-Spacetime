@@ -109,3 +109,9 @@ The two items above document an announced result and CMI's stated evaluation pro
 47. J.-C. Hwang and H. Noh, “Maxwell equations in curved spacetime,” *European Physical Journal C* 83, 969 (2023). https://doi.org/10.1140/epjc/s10052-023-12135-0
 \n48. E. Anderson, “The Problem of Time in Quantum Gravity,” arXiv:1206.2403 (2012). https://arxiv.org/abs/1206.2403
 49. Stanford Encyclopedia of Philosophy, “Quantum Gravity,” section on the problem of time. https://plato.stanford.edu/entries/quantum-gravity/
+\n\n## Segmental modes and tensor decompositions
+
+50. C. Clarkson and B. Osano, “Locally extracting scalar, vector and tensor modes in cosmological perturbation theory,” *Physical Review D* 85, 063518 (2012). https://arxiv.org/abs/1102.4265
+51. “Testing general relativity in cosmology,” *Living Reviews in Relativity* (2019). https://pmc.ncbi.nlm.nih.gov/articles/PMC6299071/
+52. D. Baumann, *Cosmology*, lecture notes, cosmological perturbations and scalar–vector–tensor decomposition. https://arxiv.org/abs/1807.03098
+53. I. Daubechies, *Ten Lectures on Wavelets*, SIAM (1992).
