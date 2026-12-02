@@ -1,0 +1,56 @@
+# References and Source Register
+
+This register documents the baseline literature and source material used to frame the research. It is not evidence that TPS is correct. Add exact page/section references and access dates when making specific claims.
+
+## General relativity and black holes
+
+1. A. Einstein, “The Field Equations of Gravitation,” *Sitzungsberichte der Preussischen Akademie der Wissenschaften* (1915), 844–847. Historical primary source.
+2. S. W. Hawking and G. F. R. Ellis, *The Large Scale Structure of Space-Time*, Cambridge University Press (1973). DOI: https://doi.org/10.1017/CBO9780511524646
+3. J. M. Bardeen, B. Carter, S. W. Hawking, “The Four Laws of Black Hole Mechanics,” *Communications in Mathematical Physics* 31, 161–170 (1973). https://doi.org/10.1007/BF01645742
+
+## Quantum field theory and quantum gravity
+
+4. M. E. Peskin and D. V. Schroeder, *An Introduction to Quantum Field Theory*, Westview Press (1995).
+5. C. Kiefer, *Quantum Gravity*, 3rd ed., Oxford University Press (2012).
+6. Stanford Encyclopedia of Philosophy, “Quantum Gravity.” https://plato.stanford.edu/entries/quantum-gravity/
+7. F. Marchesano, G. Shiu, T. Weigand, “The Standard Model from String Theory: What Have We Learned?” *Annual Review of Nuclear and Particle Science* 74 (2024). https://doi.org/10.1146/annurev-nucl-102622-012235
+
+## Thermodynamics, entropy, and time
+
+8. L. Boltzmann, “On the Relation between the Second Fundamental Theorem of the Mechanical Theory of Heat and Probability Calculations Regarding the Conditions for Thermal Equilibrium” (1877).
+9. J. D. Bekenstein, “Black Holes and Entropy,” *Physical Review D* 7, 2333 (1973). https://doi.org/10.1103/PhysRevD.7.2333
+10. R. Landauer, “Irreversibility and Heat Generation in the Computing Process,” *IBM Journal of Research and Development* 5, 183–191 (1961). https://doi.org/10.1147/rd.53.0183
+11. B. W. Roberts, “Does Thermodynamics Have a Reversibility Problem?” *Mind* (published 25 May 2026). https://doi.org/10.1093/mind/fzag008
+
+## Fluid dynamics and the 2026 Navier–Stokes development
+
+12. C. L. Fefferman, “Existence and Smoothness of the Navier–Stokes Equation,” Clay Mathematics Institute official problem description. https://www.claymath.org/millennium/navier-stokes-equation/
+13. OpenAI, “On the Navier–Stokes Millennium Prize Problem,” research announcement (8 September 2026), paper and Lean formalization linked from: https://openai.com/index/navier-stokes-solution/
+14. Clay Mathematics Institute, “Navier-Stokes Announcement” (11 September 2026). https://www.claymath.org/news/navier-stokes-announcement/
+15. OpenAI, Navier–Stokes and Euler Lean formalizations. https://github.com/openai/NavierStokesAndEuler
+
+**Interpretation note:** the 2026 announcement and the CMI evaluation process must be represented accurately. Do not write that the Millennium Prize has been formally awarded or that community review is complete unless a later authoritative update establishes that.
+
+## Matter-antimatter asymmetry
+
+16. A. D. Sakharov, “Violation of CP Invariance, C Asymmetry, and Baryon Asymmetry of the Universe,” *JETP Letters* 5 (1967), 24–27.
+17. “Matter and antimatter in the universe,” *New Journal of Physics* 14 (2012). https://doi.org/10.1088/1367-2630/14/9/095012
+18. CERN, “Antimatter.” https://home.cern/science/physics/antimatter
+
+## Cosmology and dark sector
+
+19. Planck Collaboration, “Planck 2018 results. VI. Cosmological parameters,” *Astronomy & Astrophysics* 641, A6 (2020). https://doi.org/10.1051/0004-6361/201833910
+20. NASA, “Dark Matter.” https://science.nasa.gov/dark-matter/
+21. NASA, “Dark Energy.” https://science.nasa.gov/dark-energy/
+
+## Fundamental constants
+
+22. NIST, CODATA recommended values of the fundamental physical constants. Use the latest available adjustment for numerical work: https://physics.nist.gov/cuu/Constants/
+
+## Citation practice
+
+- Prefer original papers and authoritative reviews for technical claims.
+- Institutional explainers are useful for orientation, not substitutes for primary literature.
+- Record version, date accessed, DOI, and exact claim supported.
+- Cite conflicting evidence as well as supporting evidence.
+- Do not reproduce long copyrighted passages; paraphrase and cite.
