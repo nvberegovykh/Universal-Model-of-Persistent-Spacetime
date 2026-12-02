@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this research framework, please cite the repository."
+title: "Universal Model of Persistent Spacetime"
+authors:
+  - family-names: Beregovykh
+    given-names: Nikita
+version: 0.2.0
+date-released: 2026-12-02
+repository-code: "https://github.com/nvberegovykh/Universal-Model-of-Persistent-Spacetime"
+license: MIT
