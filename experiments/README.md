@@ -77,3 +77,17 @@ python3 experiments/maxwell_flrw_1d.py --mode oscillating --amplitude 0.2 --freq
 ```
 
 See [maxwell-flrw-benchmark.md](maxwell-flrw-benchmark.md) for assumptions and limitations.
+\n\n## STPH segmental Fourier reconstruction benchmark
+
+File: `stph_reconstruction.py`
+
+This representation-only benchmark constructs overlapping localized windows, normalizes them to a partition of unity, expands each windowed signal in discrete Fourier modes, and reconstructs the original periodic signal. It reports relative reconstruction error and Parseval consistency.
+
+Run:
+
+```bash
+python3 experiments/stph_reconstruction.py --samples 64 --segments 4 --overlap 8
+python3 -m unittest discover -s experiments/tests -v
+```
+
+This validates numerical bookkeeping for a scalar signal. It does **not** validate tensor modes, quantum particles, matter ontology, covariance, or the universal STPH conjecture. Those require separate physical models and benchmarks.
