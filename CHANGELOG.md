@@ -48,3 +48,15 @@ All scientific claims remain subject to the status and limitations stated in the
 - Mapped STPH against Fourier, wavelet, SVT, QFT, soliton, effective-field, and numerical-relativity methods.
 - Added six benchmark systems and falsifiable hypotheses, including universal representability.
 - Added a standard-library segmented Fourier reconstruction and Parseval benchmark with unit tests.
+
+
+## 0.8.0 — 2026-12-02
+
+- Added TPS-PIM-001, a practical Polywave Information Modeling specification and canonical JSON record.
+- Added dependency-free reference methods for partition-of-unity segmental Fourier encoding and reconstruction.
+- Added Euclidean vector and symmetric rank-2 tensor rotation operations with invariance tests.
+- Added a graph diffusion multiscale pyramid with exact telescoping reconstruction.
+- Added temporal state-transition encoding and reconstruction.
+- Added automated tests for schema, reconstruction, tensor invariance, graph reconstruction, and temporal histories.
+- Corrected literal escaped-newline formatting in repository documentation.
+- Explicitly separated informational representation methods from the unproven physical STPH ontology conjecture.
