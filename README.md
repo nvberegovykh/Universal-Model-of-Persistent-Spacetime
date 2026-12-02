@@ -89,10 +89,27 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [docs/glossary.md](docs/glossary.md) — controlled terminology.
 - [research/foundations-and-open-problems.md](research/foundations-and-open-problems.md) — scientific map and open questions.
 - [research/first-model-roadmap.md](research/first-model-roadmap.md) — staged mathematical plan.
+- [research/persistence-observable.md](research/persistence-observable.md) — first operational definition of persistence.
+- [research/seed-equation-reconstruction.md](research/seed-equation-reconstruction.md) — dimensional reconstruction of the original B/C proposal.
+- [research/thermodynamic-arrow-and-vacuum.md](research/thermodynamic-arrow-and-vacuum.md) — temperature, vacuum, fluctuations, and irreversibility.
+- [research/dark-sector-cosmology-and-universal-model.md](research/dark-sector-cosmology-and-universal-model.md) — cosmological baseline, dark sector, constants, and geometry.
 - [research/research-agenda.md](research/research-agenda.md) — work packages and acceptance criteria.
 - [research/gr-qft-string-theory-bridge.md](research/gr-qft-string-theory-bridge.md) — orientation across GR, QFT, and string-theory approaches.
 - [REFERENCES.md](REFERENCES.md) — cited baseline literature.
 - [CITATION.cff](CITATION.cff) — citation metadata.
+- [experiments/README.md](experiments/README.md) — reproducible benchmark guide.
+- [experiments/ou_persistence.py](experiments/ou_persistence.py) — standard-library Ornstein–Uhlenbeck persistence benchmark.
+
+## Reproducible first experiment
+
+The first executable benchmark validates the proposed persistence-correlation estimator against a stochastic process with known autocorrelation:
+
+```bash
+python3 experiments/ou_persistence.py --gamma 0.8 --dt 0.01 --steps 200000 --seed 7
+python3 -m unittest discover -s experiments/tests -v
+```
+
+This is a statistical-method benchmark, not a model of spacetime or quantum vacuum activity. See [experiments/README.md](experiments/README.md).
 
 ## Citation and contribution policy
 
