@@ -99,6 +99,9 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [research/gr-qft-string-theory-bridge.md](research/gr-qft-string-theory-bridge.md) — orientation across GR, QFT, and string-theory approaches.
 - [REFERENCES.md](REFERENCES.md) — cited baseline literature.
 - [CITATION.cff](CITATION.cff) — citation metadata.
+- [CONTRIBUTING.md](CONTRIBUTING.md) — research and code contribution standards.
+- [CHANGELOG.md](CHANGELOG.md) — version history.
+- [.github/workflows/research-validation.yml](.github/workflows/research-validation.yml) — automated validation workflow.
 - [papers/README.md](papers/README.md) — manuscript index and publication gate.
 - [experiments/README.md](experiments/README.md) — reproducible benchmark guide.
 - [experiments/ou_persistence.py](experiments/ou_persistence.py) — standard-library Ornstein–Uhlenbeck persistence benchmark.
