@@ -24,5 +24,8 @@ jobs:
         run: python -m unittest discover -s experiments/tests -v
       - name: Smoke-test Polywave segmental reconstruction
         run: python experiments/stph_reconstruction.py --samples 64 --segments 4 --overlap 8 --output /tmp/stph_reconstruction.csv
+      - name: Smoke-test Polywave demo
+        working-directory: experiments
+        run: python polywave_demo.py --output /tmp/polywave_demo.json
       - name: Smoke-test persistence benchmark
         run: python experiments/ou_persistence.py --gamma 0.8 --dt 0.01 --steps 10000 --max-lag 1000 --seed 7 --output /tmp/ou_persistence.csv
