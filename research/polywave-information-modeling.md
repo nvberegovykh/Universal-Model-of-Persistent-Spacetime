@@ -12,7 +12,7 @@ It combines established ideas from Fourier analysis, localized windowing, wavele
 
 ## 1. Data model
 
-A `PolywaveRecord` has a stable identifier, domain, value type, tensor rank, support metadata, decomposition metadata, coefficients, relationships, temporal metadata, quality metrics, and provenance. The JSON schema identifier is `TPS-PIM-001`.
+A `PolywaveRecord` has a stable identifier, domain, value type, tensor rank, support metadata, decomposition metadata, coefficients, relationships, temporal metadata, quality metrics, and provenance. The JSON schema identifier is `TPS-PIM-001`; the machine-readable JSON Schema 2020-12 definition is [schemas/polywave-record.schema.json](../schemas/polywave-record.schema.json).
 
 Required fields: `record_id`, `domain`, `value_type`, and `rank`. Optional fields must not be used to silently infer missing measurements. Non-finite JSON numbers are rejected by the serializer.
 
