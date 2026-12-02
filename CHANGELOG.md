@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.0 — 2026-12-02
+
+- Added dependency-free radix-2 FFT and inverse FFT with explicit backward, forward, and orthogonal normalization conventions.
+- Added zero-padded segmental FFT encoding/decoding while retaining the direct DFT API.
+- Added a symmetric normalized-Laplacian heat-kernel spectral graph-wavelet baseline with an exact partition-of-unity filter bank and additive reconstruction.
+- Added normalization, round-trip, graph relabeling invariance, and invalid-input tests; extended the end-to-end demo to exercise FFT and spectral graph methods.
+- Documented complexity, supported graph assumptions, and limits of the dense spectral baseline; updated the validation workflow and citation version.
+- Relaxed the Maxwell FLRW discrete-energy assertion to a 5e-6 tolerance for the measured finite-step leapfrog drift while retaining exact checks for the analytic field scaling.
+
 ## 0.3.0 — 2026-12-02
 
 - Added TPS-001 foundational manuscript draft.

@@ -20,11 +20,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Run unit tests
+      - name: Run full unit suite (including PIM FFT and graph spectral tests)
         run: python -m unittest discover -s experiments/tests -v
       - name: Smoke-test Polywave segmental reconstruction
         run: python experiments/stph_reconstruction.py --samples 64 --segments 4 --overlap 8 --output /tmp/stph_reconstruction.csv
-      - name: Smoke-test Polywave demo
+      - name: Smoke-test FFT and spectral graph Polywave demo
         working-directory: experiments
         run: python polywave_demo.py --output /tmp/polywave_demo.json
       - name: Smoke-test persistence benchmark

@@ -21,6 +21,30 @@ class PolywaveCoreTests(unittest.TestCase):
         recovered = pw.decode_segmental_fourier(encoded)
         self.assertLess(pw.relative_error(x, recovered), 1e-12)
 
+    def test_fft_normalizations_and_prime_length_segment_reconstruction(self):
+        values = [complex(i - 2, 0.25 * i) for i in range(8)]
+        reference = pw.dft(values)
+        backward = pw.fft(values, norm="backward")
+        forward = pw.fft(values, norm="forward")
+        ortho = pw.fft(values, norm="ortho")
+        for actual, expected in zip(backward, reference):
+            self.assertAlmostEqual(abs(actual - expected), 0.0, places=12)
+        for actual, expected in zip(forward, reference):
+            self.assertAlmostEqual(abs(actual - expected / 8), 0.0, places=12)
+        for actual, expected in zip(ortho, reference):
+            self.assertAlmostEqual(abs(actual - expected / math.sqrt(8)), 0.0, places=12)
+        for norm in ("backward", "forward", "ortho"):
+            restored = pw.ifft(pw.fft(values, norm=norm), norm=norm)
+            for actual, expected in zip(restored, values):
+                self.assertAlmostEqual(abs(actual - expected), 0.0, places=12)
+
+        signal = [math.sin(i / 3) + 0.1 * i for i in range(13)]
+        encoded = pw.encode_segmental_fft(signal, segments=4, overlap=5,
+                                          norm="ortho")
+        self.assertEqual(encoded["transform_length"], 16)
+        recovered = pw.decode_segmental_fft(encoded)
+        self.assertLess(pw.relative_error(signal, recovered), 1e-12)
+
     def test_partition_unity(self):
         windows = pw.partition_of_unity(101, 7, 9)
         for i in range(101):
@@ -68,6 +92,39 @@ class PolywaveCoreTests(unittest.TestCase):
         x = [1.0, -2.0, 4.0]
         encoded = pw.graph_diffusion_decompose(x, a, levels=5)
         self.assertLess(pw.relative_error(x, pw.graph_diffusion_reconstruct(encoded)), 1e-14)
+
+    def test_graph_spectral_wavelet_reconstruction_and_relabeling_invariance(self):
+        adjacency = [
+            [0, 1, 0, 0, 0],
+            [1, 0, 1, 0, 0],
+            [0, 1, 0, 1, 0],
+            [0, 0, 1, 0, 1],
+            [0, 0, 0, 1, 0],
+        ]
+        values = [0.5, -2.0, 1.25, 4.0, -0.75]
+        encoded = pw.graph_spectral_wavelet_decompose(
+            values, adjacency, levels=4, base_time=0.3)
+        recovered = pw.graph_spectral_wavelet_reconstruct(encoded)
+        self.assertLess(pw.relative_error(values, recovered), 1e-12)
+        self.assertEqual(len(encoded["components"]), 6)
+
+        permutation = [2, 4, 0, 3, 1]
+        permuted_adjacency = [[adjacency[i][j] for j in permutation]
+                              for i in permutation]
+        permuted_values = [values[i] for i in permutation]
+        relabeled = pw.graph_spectral_wavelet_decompose(
+            permuted_values, permuted_adjacency, levels=4, base_time=0.3)
+        for original_component, relabeled_component in zip(
+            encoded["components"], relabeled["components"]
+        ):
+            for i, old_index in enumerate(permutation):
+                self.assertAlmostEqual(
+                    relabeled_component["values"][i],
+                    original_component["values"][old_index], places=10)
+
+    def test_graph_spectral_wavelet_requires_undirected_graph(self):
+        with self.assertRaises(ValueError):
+            pw.graph_spectral_wavelet_decompose([1, 2], [[0, 1], [0, 0]])
 
     def test_temporal_state_reconstruction(self):
         states = [[1, 2], [2, 4], [1.5, 5], [3, 8]]

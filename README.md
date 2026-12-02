@@ -3,7 +3,7 @@
 **Research program:** Theory of Persistent Spacetime (TPS)  
 **Method:** Observer's Method  
 **Status:** Foundational hypothesis / exploratory research  
-**Version:** 0.8.0 · 2 December 2026
+**Version:** 0.9.0 · 2 December 2026
 
 > Investigating whether persistent physical structures can be described as dynamically stable configurations of interacting fields, events, and spacetime geometry.
 
@@ -99,9 +99,9 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [research/gravity-electromagnetism-dynamical-spacetime.md](research/gravity-electromagnetism-dynamical-spacetime.md) — Einstein–Maxwell coupling, cosmological expansion, gravitational waves, and electromagnetic back-reaction.
 - [research/spacetime-time-events-origins.md](research/spacetime-time-events-origins.md) — vacuum versus nothing, proper time, causal order, event definitions, and the limits of origin explanations.
 - [schemas/polywave-record.schema.json](schemas/polywave-record.schema.json) — JSON Schema 2020-12 definition of the canonical TPS-PIM-001 record.
-- [research/polywave-information-modeling.md](research/polywave-information-modeling.md) — TPS-PIM-001 reference specification, record schema, reconstruction, tensor transformations, graph diffusion, and temporal encoding.
+- [research/polywave-information-modeling.md](research/polywave-information-modeling.md) — TPS-PIM-001 reference specification, record schema, FFT transforms, tensor transformations, graph diffusion and spectral wavelets, and temporal encoding.
 - [experiments/polywave_demo.py](experiments/polywave_demo.py) — deterministic end-to-end field, graph, temporal and record serialization demonstration.
-- [experiments/polywave_core.py](experiments/polywave_core.py) — dependency-free Polywave Record, segmental Fourier, tensor, graph, and temporal reference methods.
+- [experiments/polywave_core.py](experiments/polywave_core.py) — dependency-free Polywave Record, direct DFT and radix-2 FFT, tensor, graph diffusion and spectral wavelet, and temporal reference methods.
 - [experiments/tests/test_polywave_core.py](experiments/tests/test_polywave_core.py) — automated PIM core tests.
 - [research/segmental-tensoric-polywave-hypothesis.md](research/segmental-tensoric-polywave-hypothesis.md) — STPH representation hypothesis, mathematical architecture, benchmark systems, and falsifiers.
 - [research/physical-constants-and-scale-bridges.md](research/physical-constants-and-scale-bridges.md) — dimensionless constants, running couplings, and scale matching.
@@ -123,7 +123,7 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 
 ## Polywave Information Modeling
 
-The new [TPS-PIM-001 specification](research/polywave-information-modeling.md) defines a portable Polywave Record and reference methods for scalar signal decomposition, Euclidean vector/tensor transformations, graph diffusion pyramids, and temporal state reconstruction. These are informational modeling methods; they do not establish the universal physical STPH conjecture. Run the PIM tests with `python3 -m unittest discover -s experiments/tests -v`.
+The [TPS-PIM-001 specification](research/polywave-information-modeling.md) defines a portable Polywave Record and reference methods for scalar signal decomposition, Euclidean vector/tensor transformations, graph diffusion and spectral wavelet baselines, and temporal state reconstruction. The additive FFT encoder uses an explicit normalization convention and zero-pads each segment to a power of two. The graph spectral baseline uses a symmetric normalized Laplacian and heat-kernel filters with exact additive reconstruction. These are informational modeling methods; they do not establish the universal physical STPH conjecture. Run the full validation suite with `python3 -m unittest discover -s experiments/tests -v`.
 
 ## Current research manuscript
 

@@ -8,8 +8,9 @@ import math
 from pathlib import Path
 
 from polywave_core import (
-    PolywaveRecord, decode_segmental_fourier, encode_segmental_fourier,
-    relative_error, graph_diffusion_decompose, graph_diffusion_reconstruct,
+    PolywaveRecord, decode_segmental_fft, encode_segmental_fft,
+    relative_error, graph_spectral_wavelet_decompose,
+    graph_spectral_wavelet_reconstruct,
     temporal_transitions, reconstruct_temporal,
 )
 
@@ -22,16 +23,18 @@ def main() -> None:
     signal = [math.sin(2 * math.pi * 5 * i / 128) +
               0.25 * math.cos(2 * math.pi * 17 * i / 128)
               for i in range(128)]
-    encoded = encode_segmental_fourier(signal, segments=8, overlap=12)
-    recovered = decode_segmental_fourier(encoded)
+    encoded = encode_segmental_fft(signal, segments=8, overlap=12,
+                                   norm="backward")
+    recovered = decode_segmental_fft(encoded)
     signal_error = relative_error(signal, recovered)
 
     adjacency = [[0, 1, 0, 0], [1, 0, 1, 0],
                  [0, 1, 0, 1], [0, 0, 1, 0]]
     graph_values = [1.0, -0.5, 2.0, 4.0]
-    graph_encoded = graph_diffusion_decompose(graph_values, adjacency, levels=4)
+    graph_encoded = graph_spectral_wavelet_decompose(
+        graph_values, adjacency, levels=4, base_time=0.5)
     graph_error = relative_error(graph_values,
-                                 graph_diffusion_reconstruct(graph_encoded))
+                                 graph_spectral_wavelet_reconstruct(graph_encoded))
 
     states = [[1.0, 0.0], [1.5, 0.2], [1.2, 0.7], [2.0, 1.0]]
     history = temporal_transitions(states)

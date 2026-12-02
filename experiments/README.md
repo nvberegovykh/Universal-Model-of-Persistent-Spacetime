@@ -108,7 +108,9 @@ It exercises scalar encoding/decoding, graph diffusion reconstruction, temporal 
 
 File: `polywave_core.py`
 
-This dependency-free module implements a JSON-serializable `PolywaveRecord`, normalized segmental Fourier encoding/decoding, Euclidean vector and rank-2 tensor rotations, a graph diffusion pyramid, and temporal state-transition reconstruction.
+This dependency-free module implements a JSON-serializable `PolywaveRecord`, direct-DFT and normalized radix-2 FFT segmental encoding/decoding, Euclidean vector and rank-2 tensor rotations, a graph diffusion pyramid, a heat-kernel spectral graph-wavelet baseline, and temporal state-transition reconstruction.
+
+The FFT encoder records its `backward`, `forward`, or `ortho` normalization and pads blocks to the next power of two. The graph spectral baseline uses a dense symmetric normalized Laplacian eigendecomposition and a heat-kernel filter bank; it is intended for small graphs and verifies exact additive reconstruction plus vertex relabeling invariance. See [../research/polywave-information-modeling.md](../research/polywave-information-modeling.md) for assumptions and complexity limits.
 
 Run the tests:
 
@@ -116,4 +118,4 @@ Run the tests:
 python3 -m unittest discover -s experiments/tests -v
 ```
 
-The graph pyramid uses row-normalized neighbor averaging and telescoping detail coefficients; it is not a spectral graph-wavelet implementation. Tensor tests cover orthogonal Euclidean transformations only, not Lorentz or general-coordinate covariance. The direct DFT is a correctness baseline with quadratic computational cost, not a production FFT implementation. See [../research/polywave-information-modeling.md](../research/polywave-information-modeling.md).
+The row-normalized graph diffusion pyramid remains available as a distinct baseline. Tensor tests cover orthogonal Euclidean transformations only, not Lorentz or general-coordinate covariance. The direct DFT remains a quadratic-cost reference alongside the FFT method. See [../research/polywave-information-modeling.md](../research/polywave-information-modeling.md).
