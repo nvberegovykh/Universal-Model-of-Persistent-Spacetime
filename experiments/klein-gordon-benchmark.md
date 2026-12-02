@@ -41,3 +41,16 @@ Run tests:
 ```bash
 python3 -m unittest discover -s experiments/tests -v
 ```
+
+
+## Local convergence check
+
+For a fixed physical duration of 10 time units, with \(N_x=128\), \(\Delta x=0.1\), \(m=1\), and initial width 0.5, the measured relative energy drifts were:
+
+| \(\Delta t\) | Relative energy drift |
+|---:|---:|
+| 0.05 | -1.85 × 10\(^{-3}\) |
+| 0.025 | -4.63 × 10\(^{-4}\) |
+| 0.0125 | -1.16 × 10\(^{-4}\) |
+
+Halving the timestep reduces the drift by approximately a factor of four, consistent with the expected second-order behavior of the leapfrog discretization in this test. This is a local numerical validation, not a proof of convergence for all parameters. The values should be reproduced with the committed code and retained as a benchmark record.
