@@ -90,6 +90,7 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [research/foundations-and-open-problems.md](research/foundations-and-open-problems.md) — scientific map and open questions.
 - [research/first-model-roadmap.md](research/first-model-roadmap.md) — staged mathematical plan.
 - [research/research-agenda.md](research/research-agenda.md) — work packages and acceptance criteria.
+- [research/gr-qft-string-theory-bridge.md](research/gr-qft-string-theory-bridge.md) — orientation across GR, QFT, and string-theory approaches.
 - [REFERENCES.md](REFERENCES.md) — cited baseline literature.
 - [CITATION.cff](CITATION.cff) — citation metadata.
 
