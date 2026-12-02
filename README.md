@@ -98,6 +98,7 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [research/relativistic-hydrodynamics-bridge.md](research/relativistic-hydrodynamics-bridge.md) — transport, relativistic fluids, and the limits of the Navier–Stokes analogy.
 - [research/gravity-electromagnetism-dynamical-spacetime.md](research/gravity-electromagnetism-dynamical-spacetime.md) — Einstein–Maxwell coupling, cosmological expansion, gravitational waves, and electromagnetic back-reaction.
 - [research/spacetime-time-events-origins.md](research/spacetime-time-events-origins.md) — vacuum versus nothing, proper time, causal order, event definitions, and the limits of origin explanations.
+- [schemas/polywave-record.schema.json](schemas/polywave-record.schema.json) — JSON Schema 2020-12 definition of the canonical TPS-PIM-001 record.
 - [research/polywave-information-modeling.md](research/polywave-information-modeling.md) — TPS-PIM-001 reference specification, record schema, reconstruction, tensor transformations, graph diffusion, and temporal encoding.
 - [experiments/polywave_demo.py](experiments/polywave_demo.py) — deterministic end-to-end field, graph, temporal and record serialization demonstration.
 - [experiments/polywave_core.py](experiments/polywave_core.py) — dependency-free Polywave Record, segmental Fourier, tensor, graph, and temporal reference methods.
