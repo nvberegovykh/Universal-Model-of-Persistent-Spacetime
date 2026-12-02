@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/nvberegovykh/Universal-Model-of-Persistent-Spacetime/blob/main/schemas/polywave-record.schema.json",
+  "title": "TPS Polywave Record",
+  "description": "Portable informational record for field, tensor, graph, or temporal polywave representations. This schema defines data structure, not physical ontology.",
+  "type": "object",
+  "required": ["schema", "record_id", "domain", "value_type", "rank"],
+  "properties": {
+    "schema": { "const": "TPS-PIM-001" },
+    "record_id": { "type": "string", "minLength": 1 },
+    "domain": { "type": "string", "minLength": 1 },
+    "value_type": { "type": "string", "minLength": 1 },
+    "rank": { "type": "integer", "minimum": 0 },
+    "support": { "type": "object" },
+    "decomposition": { "type": "object" },
+    "coefficients": { "type": "object" },
+    "relationships": { "type": "array", "items": { "type": "object" } },
+    "temporal": { "type": "object" },
+    "quality": { "type": "object" },
+    "provenance": { "type": "object" }
+  },
+  "additionalProperties": false
+}
