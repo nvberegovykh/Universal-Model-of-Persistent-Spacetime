@@ -33,14 +33,18 @@ All scientific claims remain subject to the status and limitations stated in the
 - Added a 1D conformal-coordinate Maxwell wave benchmark on prescribed FLRW scale-factor histories.
 - Added tests for comoving energy conservation and physical field/energy scaling.
 - Opened issue #10 for the coupled gravity–electromagnetism research programme.
-\n\n## 0.6.0 — 2026-12-02
+
+
+## 0.6.0 — 2026-12-02
 
 - Added TPS-TIME-001 on spacetime structure, proper time, causal order, physical events, and origin questions.
 - Distinguished classical vacuum, quantum vacuum, and absolute nothing.
 - Added an operational event-record proposal and falsifiable research hypotheses.
 - Integrated the time/events/origins module into TPS-001 and the repository research map.
 - Advanced the manuscript to draft 0.2 and repository metadata to 0.6.0.
-\n\n## 0.7.0 — 2026-12-02
+
+
+## 0.7.0 — 2026-12-02
 
 - Added TPS-STPH-001, a formal representation hypothesis for segmental tensoric polywaves.
 - Distinguished a representation framework from an ontological claim that all objects are literally waves.
