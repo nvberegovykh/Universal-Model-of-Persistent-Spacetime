@@ -3,7 +3,7 @@
 **Research program:** Theory of Persistent Spacetime (TPS)  
 **Method:** Observer's Method  
 **Status:** Foundational hypothesis / exploratory research  
-**Version:** 0.2.0 · 2 December 2026
+**Version:** 0.3.0 · 2 December 2026
 
 > Investigating whether persistent physical structures can be described as dynamically stable configurations of interacting fields, events, and spacetime geometry.
 
@@ -93,12 +93,18 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [research/seed-equation-reconstruction.md](research/seed-equation-reconstruction.md) — dimensional reconstruction of the original B/C proposal.
 - [research/thermodynamic-arrow-and-vacuum.md](research/thermodynamic-arrow-and-vacuum.md) — temperature, vacuum, fluctuations, and irreversibility.
 - [research/dark-sector-cosmology-and-universal-model.md](research/dark-sector-cosmology-and-universal-model.md) — cosmological baseline, dark sector, constants, and geometry.
+- [papers/TPS-001-persistence-fluctuation-events.md](papers/TPS-001-persistence-fluctuation-events.md) — integrated foundational manuscript, draft 0.1.
 - [research/research-agenda.md](research/research-agenda.md) — work packages and acceptance criteria.
 - [research/gr-qft-string-theory-bridge.md](research/gr-qft-string-theory-bridge.md) — orientation across GR, QFT, and string-theory approaches.
 - [REFERENCES.md](REFERENCES.md) — cited baseline literature.
 - [CITATION.cff](CITATION.cff) — citation metadata.
+- [papers/README.md](papers/README.md) — manuscript index and publication gate.
 - [experiments/README.md](experiments/README.md) — reproducible benchmark guide.
 - [experiments/ou_persistence.py](experiments/ou_persistence.py) — standard-library Ornstein–Uhlenbeck persistence benchmark.
+
+## Current research manuscript
+
+The first integrated paper is [TPS-001 — Persistence, Fluctuation, and the Structure of Physical Events](papers/TPS-001-persistence-fluctuation-events.md). It is a foundational draft, not a peer-reviewed theory or a claim of experimental discovery. Its publication gate is documented in [papers/README.md](papers/README.md).
 
 ## Reproducible first experiment
 
