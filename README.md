@@ -105,6 +105,7 @@ Sources: [OpenAI research announcement](https://openai.com/index/navier-stokes-s
 - [papers/README.md](papers/README.md) — manuscript index and publication gate.
 - [experiments/README.md](experiments/README.md) — reproducible benchmark guide.
 - [experiments/ou_persistence.py](experiments/ou_persistence.py) — standard-library Ornstein–Uhlenbeck persistence benchmark.
+- [experiments/klein_gordon_1d.py](experiments/klein_gordon_1d.py) — classical scalar-field evolution with energy monitoring and field persistence correlation.
 
 ## Current research manuscript
 
