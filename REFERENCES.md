@@ -54,3 +54,31 @@ This register documents the baseline literature and source material used to fram
 - Record version, date accessed, DOI, and exact claim supported.
 - Cite conflicting evidence as well as supporting evidence.
 - Do not reproduce long copyrighted passages; paraphrase and cite.
+
+
+## Covariant fields, stress-energy, and effective gravity
+
+23. D. Tong, *General Relativity*, University of Cambridge lecture notes, especially the Einstein equations, scalar-field stress-energy, and covariant conservation: https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html
+24. J. F. Donoghue, “General relativity as an effective field theory: The leading quantum corrections,” *Physical Review D* 50, 3874–3888 (1994). https://doi.org/10.1103/PhysRevD.50.3874
+25. J. F. Donoghue, “The effective field theory treatment of quantum gravity,” arXiv:1209.3511 (2012). https://arxiv.org/abs/1209.3511
+26. C. P. Burgess, “Quantum Gravity in Everyday Life: General Relativity as an Effective Field Theory,” *Living Reviews in Relativity* 7, 5 (2004). https://doi.org/10.12942/lrr-2004-5
+
+## Statistical mechanics, thermal states, and fluctuations
+
+27. D. Tong, *Statistical Physics*, University of Cambridge lecture notes, including canonical ensemble, ground-state limit, and energy fluctuations: https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S1.html
+28. D. Tong, *Statistical Physics*, course landing page and complete notes: https://www.davidtong.org/teaching/statistical-physics/
+
+## Matter-antimatter asymmetry: original source
+
+29. A. D. Sakharov, “Violation of CP Invariance, C Asymmetry, and Baryon Asymmetry of the Universe,” *JETP Letters* 5, 24–27 (1967). English source record and reprint details: https://ufn.ru/en/articles/1991/5/h/ . Original paper received 23 September 1966 and appeared in 1967.
+
+## Planck units and fundamental constants
+
+30. NIST, CODATA 2022 recommended values of the fundamental physical constants, including Planck length and Planck time: https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf
+
+## Research-status notes
+
+31. OpenAI, “On the Navier–Stokes Millennium Prize Problem” (8 September 2026): https://openai.com/index/navier-stokes-solution/
+32. Clay Mathematics Institute, “Navier-Stokes Announcement” (11 September 2026): https://www.claymath.org/news/navier-stokes-announcement/
+
+The two items above document an announced result and CMI's stated evaluation process. They do not document a prize award or completed institutional recognition. Re-check status before each publication that discusses this development.
