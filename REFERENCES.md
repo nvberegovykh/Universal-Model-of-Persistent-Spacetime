@@ -98,3 +98,12 @@ The two items above document an announced result and CMI's stated evaluation pro
 38. P. Anninos, T. Rothman, and A. Palessandro, “Graviton-photon oscillations in an expanding universe,” *Physics of the Dark Universe* 44 (2024), 101480. https://doi.org/10.1016/j.dark.2024.101480 ; https://arxiv.org/abs/2401.08346
 39. V. Domcke, C. Garcia-Cely, and S. M. Lee, “Gravitational wave scattering on magnetic fields,” *JCAP* 11 (2025) 016. https://doi.org/10.1088/1475-7516/2025/11/016
 40. A. Addazi, S. Capozziello, and Q. Gan, “Resonant graviton–photon conversion with stochastic magnetic field in the expanding universe,” *Physics of the Dark Universe* 48 (2025), 101844.
+\n\n## Spacetime, causal structure, and the problem of time
+
+41. A. Einstein, “The Foundation of the General Theory of Relativity,” *Annalen der Physik* 49 (1916). English translation: https://einsteinpapers.press.princeton.edu/vol6-trans/158
+42. A. Carlotto, “The general relativistic constraint equations,” *Living Reviews in Relativity* 24, 2 (2021). https://doi.org/10.1007/s41114-020-00030-z
+43. J. Earman, *Bangs, Crunches, Whimpers, and Shrieks: Singularities and Acausalities in Relativistic Spacetimes*, Oxford University Press (1995).
+44. C. J. Isham, “Canonical Quantum Gravity and the Problem of Time,” arXiv:gr-qc/9210011 (1992). https://arxiv.org/abs/gr-qc/9210011
+45. K. V. Kuchař, “Time and Interpretations of Quantum Gravity,” in *Proceedings of the 4th Canadian Conference on General Relativity and Relativistic Astrophysics* (1992).
+46. H. D. Zeh, *The Physical Basis of the Direction of Time*, 5th ed., Springer (2007).
+47. J.-C. Hwang and H. Noh, “Maxwell equations in curved spacetime,” *European Physical Journal C* 83, 969 (2023). https://doi.org/10.1140/epjc/s10052-023-12135-0
