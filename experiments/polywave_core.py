@@ -236,3 +236,37 @@ def reconstruct_temporal(encoded: dict[str, Any]) -> list[list[float]]:
         state = [x + float(dx) for x, dx in zip(state, delta)]
         result.append(state)
     return result
+
+
+def encode_component_fields(components: dict[str, Sequence[float]],
+                            segments: int = 4,
+                            overlap: int = 4) -> dict[str, Any]:
+    """Encode named scalar channels on a shared support as a vector/tensor field.
+
+    Component names carry the declared index semantics (for example x,y,z or
+    xx,xy,xz,yy,yz,zz). This routine encodes channels independently; callers
+    remain responsible for supplying correct tensor transformation laws.
+    """
+    if not components:
+        raise ValueError("at least one named component is required")
+    lengths = {len(values) for values in components.values()}
+    if len(lengths) != 1:
+        raise ValueError("all components must share the same sample support")
+    return {
+        "method": "component-field-segmental-fourier",
+        "component_names": list(components),
+        "components": {
+            name: encode_segmental_fourier(values, segments, overlap)
+            for name, values in components.items()
+        },
+    }
+
+
+def decode_component_fields(encoded: dict[str, Any]) -> dict[str, list[float]]:
+    if encoded.get("method") != "component-field-segmental-fourier":
+        raise ValueError("unsupported component-field representation")
+    names = encoded.get("component_names", [])
+    payloads = encoded.get("components", {})
+    if not names or set(names) != set(payloads):
+        raise ValueError("component names and coefficient blocks disagree")
+    return {name: decode_segmental_fourier(payloads[name]) for name in names}
